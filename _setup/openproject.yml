@@ -1,0 +1,2 @@
+services:
+  autoheal: {profiles: [autoheal]}   # wants the Docker socket; not needed locally

@@ -1,0 +1,12 @@
+# Secrets (generated locally by _setup/init.sh)
+.env
+*.env
+# Third-party checkouts, cloned by _setup/init.sh
+/appflowy-cloud/
+/cap/
+/chatwoot/
+/open-higgsfield/
+/open-seo/
+/openproject-docker/
+/voicestudio/
+.DS_Store

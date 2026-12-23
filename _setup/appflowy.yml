@@ -1,0 +1,8 @@
+services:
+  minio: {image: 'pgsty/minio:RELEASE.2026-08-04T00-00-00Z'}
+  ai: {profiles: [ai]}   # needs an OpenAI key
+  appflowy_cloud: {environment: [APPFLOWY_APPLICATION_HOST=0.0.0.0]}
+  appflowy_search: {environment: [APPFLOWY_SEARCH_HOST=0.0.0.0]}
+  # Notion/file import. Hardcodes an IPv6 listener, so it crashes on hosts without IPv6.
+  # On a normal machine, delete the next line to enable it.
+  appflowy_worker: {profiles: [worker]}

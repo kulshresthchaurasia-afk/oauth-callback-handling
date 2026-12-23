@@ -1,0 +1,2 @@
+services:
+  media-server: {build: !reset null, image: 'ghcr.io/capsoftware/cap-media-server:latest'}
